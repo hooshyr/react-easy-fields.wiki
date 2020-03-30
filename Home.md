@@ -1,7 +1,8 @@
 Welcome to the react-easy-fields wiki!
 ![React Easy Fields](https://i.ibb.co/8gPWYk9/Screenshot-from-2020-03-31-06-32-16.png)
 Step 1: **Form Fields**
-```const fields = [
+```
+const fields = [
     {
       label: 'First Name',
       id: 'first_name'
@@ -37,14 +38,19 @@ Step 1: **Form Fields**
         }
       ]
     }
-  ]```
+  ]
+```
 
 Step 2: **Submit Function**
-```const handleSubmit = data => {
+```
+const handleSubmit = data => {
     // Api Implementation
     console.log(data);
-  }```
+  }
+```
 
 Step 3: **Enjoy**
-```<h1>React Easy Fields</h1>
-      <DynamicForm fields={fields} onSubmit={handleSubmit} />```
+```
+<h1>React Easy Fields</h1>
+<DynamicForm fields={fields} onSubmit={handleSubmit} />
+```
